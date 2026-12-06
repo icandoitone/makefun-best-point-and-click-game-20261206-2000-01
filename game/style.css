@@ -1,0 +1,73 @@
+/* The Clockmaker's Cat — warm workshop styling for the HUD chrome. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #17100a; height: 100%; }
+body { font-family: Georgia, 'Times New Roman', serif; color: #f3e6c8; overflow: hidden; }
+#stage { position: relative; width: 1280px; height: 800px; margin: 0 auto; }
+#scene { display: block; width: 1280px; height: 800px; cursor: default; }
+#tooltip {
+  position: absolute; pointer-events: none; z-index: 5;
+  background: rgba(30, 18, 8, 0.92); color: #ffe9b0;
+  border: 1px solid #c9a35c; border-radius: 8px;
+  padding: 4px 10px; font-size: 15px; font-style: italic; white-space: nowrap;
+}
+#hud { position: absolute; left: 0; right: 0; bottom: 0; z-index: 4; }
+#titlebar {
+  display: flex; align-items: center; gap: 14px;
+  padding: 6px 16px;
+  background: linear-gradient(180deg, rgba(43, 26, 12, 0.88), rgba(43, 26, 12, 0.72));
+  border-top: 2px solid #c9a35c;
+  font-size: 15px;
+}
+#gametitle { font-weight: bold; letter-spacing: 1px; color: #ffd98a; font-size: 18px; }
+#clockread { font-style: italic; color: #d8c49a; flex: 1; }
+#titlebar button {
+  font-family: inherit; font-size: 14px; color: #ffe9b0;
+  background: #5a3a1a; border: 1px solid #c9a35c; border-radius: 6px;
+  padding: 4px 10px; cursor: pointer;
+}
+#titlebar button:hover { background: #7a5226; }
+#dialogue {
+  min-height: 58px; padding: 10px 18px 8px;
+  background: rgba(24, 14, 6, 0.88);
+  border-top: 1px solid #6b4a22;
+  font-size: 19px; line-height: 1.35;
+}
+#speaker { color: #ffb347; font-weight: bold; margin-right: 10px; }
+#inventory {
+  display: flex; align-items: center; gap: 12px;
+  padding: 8px 16px 10px;
+  background: rgba(24, 14, 6, 0.94);
+  border-top: 1px solid #6b4a22;
+}
+#invlabel { font-weight: bold; color: #ffd98a; letter-spacing: 1px; }
+#slots { display: flex; gap: 10px; }
+.slot {
+  width: 58px; height: 58px; border: 2px solid #8a6a35; border-radius: 10px;
+  background: #2b1a0c; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  cursor: pointer; font-size: 11px; color: #e8d5a8; text-align: center; line-height: 1.1;
+}
+.slot.empty { border-style: dashed; opacity: 0.55; cursor: default; }
+.slot .glyph { font-size: 26px; line-height: 1; }
+.slot.selected { border-color: #ffd76a; background: #4a2f12; box-shadow: 0 0 10px rgba(255, 215, 106, 0.7); }
+#hint { font-size: 13px; font-style: italic; color: #b39b6d; flex: 1; text-align: right; }
+#winpanel {
+  position: absolute; inset: 0; z-index: 8;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(10, 6, 2, 0.45);
+}
+#winpanel[hidden] { display: none; }
+#wincard {
+  width: 560px; padding: 28px 32px; text-align: center;
+  background: linear-gradient(180deg, #3a2410, #241708);
+  border: 3px solid #e8c268; border-radius: 16px;
+  box-shadow: 0 0 60px rgba(255, 200, 90, 0.45);
+}
+#wincard h1 { margin: 0 0 10px; color: #ffd76a; font-size: 34px; }
+#wincard p { font-size: 18px; line-height: 1.5; margin: 8px 0; }
+#winstats { font-style: italic; color: #d8c49a; }
+#againbtn {
+  font-family: inherit; font-size: 19px; color: #241708; font-weight: bold;
+  background: #ffd76a; border: none; border-radius: 10px;
+  padding: 10px 26px; margin-top: 10px; cursor: pointer;
+}
+#againbtn:hover { background: #ffe9a0; }

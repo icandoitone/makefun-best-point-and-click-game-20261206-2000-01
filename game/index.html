@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Clockmaker's Cat — a point and click adventure</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="scene" width="1280" height="800"></canvas>
+  <div id="tooltip" hidden></div>
+  <div id="hud">
+    <div id="titlebar">
+      <span id="gametitle">The Clockmaker&rsquo;s Cat</span>
+      <span id="clockread">five to midnight</span>
+      <button id="soundbtn" type="button" title="Toggle sound">Sound: on</button>
+      <button id="restartbtn" type="button" title="Start over">Restart</button>
+    </div>
+    <div id="dialogue"><span id="speaker">Marmalade</span><span id="line">Mrrp. Midnight is coming and the great clock has stopped. Click things to look closer &mdash; and mind the drawer, it sticks.</span></div>
+    <div id="inventory"><span id="invlabel">Satchel</span><div id="slots"></div><span id="hint">Click a hotspot to walk there. Click an item, then a hotspot, to use it.</span></div>
+  </div>
+  <div id="winpanel" hidden>
+    <div id="wincard">
+      <h1>Midnight chimes!</h1>
+      <p>The great clock wakes, the chimes roll over Bramblewick, and Marmalade purrs on the windowsill. The town is saved &mdash; by one small apprentice and one very smug cat.</p>
+      <p id="winstats"></p>
+      <button id="againbtn" type="button">Play again</button>
+    </div>
+  </div>
+  <div id="test-result" hidden></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
